@@ -4,7 +4,7 @@
     <thead>
         <tr>
             <th align="left" colspan="2">
-                <img align="left" src="icons/units/unidentified_icon.png" title="LaserBot unit icon" /><img align="right" src="icons/strategicicons/icon_experimental_generic_rest.png" title="icon_experimental_generic" />LaserBot<br />Tech 1 Advanced Light Mech
+                <img align="left" src="icons/units/BRMT1EXM1_icon.png" title="LaserBot unit icon" /><img align="right" src="icons/strategicicons/icon_experimental_generic_rest.png" title="icon_experimental_generic" />LaserBot<br />Tech 1 Advanced Light Mech
             </th>
         </tr>
     </thead>

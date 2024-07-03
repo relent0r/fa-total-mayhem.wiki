@@ -4,7 +4,7 @@
     <thead>
         <tr>
             <th align="left" colspan="2">
-                <img align="left" src="icons/units/unidentified_icon.png" title="Superfly unit icon" /><img align="right" src="icons/strategicicons/icon_land3_missile_rest.png" title="icon_land3_missile" />Superfly<br />Tech 3 Rocket Battery
+                <img align="left" src="icons/units/BRNT3ML_icon.png" title="Superfly unit icon" /><img align="right" src="icons/strategicicons/icon_land3_missile_rest.png" title="icon_land3_missile" />Superfly<br />Tech 3 Rocket Battery
             </th>
         </tr>
     </thead>

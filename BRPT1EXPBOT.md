@@ -4,7 +4,7 @@
     <thead>
         <tr>
             <th align="left" colspan="2">
-                <img align="left" src="icons/units/unidentified_icon.png" title="Thaam-Thuum unit icon" /><img align="right" src="icons/strategicicons/icon_experimental_generic_rest.png" title="icon_experimental_generic" />Thaam-Thuum<br />Tech 1 Advanced Battle Bot
+                <img align="left" src="icons/units/BRPT1EXPBOT_icon.png" title="Thaam-Thuum unit icon" /><img align="right" src="icons/strategicicons/icon_experimental_generic_rest.png" title="icon_experimental_generic" />Thaam-Thuum<br />Tech 1 Advanced Battle Bot
             </th>
         </tr>
     </thead>

@@ -4,7 +4,7 @@
     <thead>
         <tr>
             <th align="left" colspan="2">
-                <img align="left" src="icons/units/unidentified_icon.png" title="Pen MK2 unit icon" /><img align="right" src="icons/strategicicons/icon_experimental_generic_rest.png" title="icon_experimental_generic" />Pen MK2<br />Tech 1 Experimental Point Defense
+                <img align="left" src="icons/units/BRMT1EXPDT2_icon.png" title="Pen MK2 unit icon" /><img align="right" src="icons/strategicicons/icon_experimental_generic_rest.png" title="icon_experimental_generic" />Pen MK2<br />Tech 1 Experimental Point Defense
             </th>
         </tr>
     </thead>

@@ -4,7 +4,7 @@
     <thead>
         <tr>
             <th align="left" colspan="2">
-                <img align="left" src="icons/units/unidentified_icon.png" title="Venom unit icon" /><img align="right" src="icons/strategicicons/icon_fighter1_antiair_rest.png" title="icon_fighter1_antiair" />Venom<br />Tech 1 Combat Fighter
+                <img align="left" src="icons/units/BRMAT1ADVFIG_icon.png" title="Venom unit icon" /><img align="right" src="icons/strategicicons/icon_fighter1_antiair_rest.png" title="icon_fighter1_antiair" />Venom<br />Tech 1 Combat Fighter
             </th>
         </tr>
     </thead>

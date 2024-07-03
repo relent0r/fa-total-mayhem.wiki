@@ -4,7 +4,7 @@
     <thead>
         <tr>
             <th align="left" colspan="2">
-                <img align="left" src="icons/units/unidentified_icon.png" title="Lupen Class unit icon" /><img align="right" src="icons/strategicicons/icon_ship3_directfire_rest.png" title="icon_ship3_directfire" />Lupen Class<br />Tech 3 Advanced Battle Ship
+                <img align="left" src="icons/units/BROST3BSHIP_icon.png" title="Lupen Class unit icon" /><img align="right" src="icons/strategicicons/icon_ship3_directfire_rest.png" title="icon_ship3_directfire" />Lupen Class<br />Tech 3 Advanced Battle Ship
             </th>
         </tr>
     </thead>

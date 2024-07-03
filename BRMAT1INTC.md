@@ -4,7 +4,7 @@
     <thead>
         <tr>
             <th align="left" colspan="2">
-                <img align="left" src="icons/units/unidentified_icon.png" title="Velox unit icon" /><img align="right" src="icons/strategicicons/icon_fighter1_antiair_rest.png" title="icon_fighter1_antiair" />Velox<br />Tech 1 Interceptor
+                <img align="left" src="icons/units/BRMAT1INTC_icon.png" title="Velox unit icon" /><img align="right" src="icons/strategicicons/icon_fighter1_antiair_rest.png" title="icon_fighter1_antiair" />Velox<br />Tech 1 Interceptor
             </th>
         </tr>
     </thead>

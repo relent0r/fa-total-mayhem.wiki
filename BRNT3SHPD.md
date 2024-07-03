@@ -4,7 +4,7 @@
     <thead>
         <tr>
             <th align="left" colspan="2">
-                <img align="left" src="icons/units/unidentified_icon.png" title="Ex-Catalyst unit icon" /><img align="right" src="icons/strategicicons/icon_experimental_generic_rest.png" title="icon_experimental_generic" />Ex-Catalyst<br />Tech 3 Super Heavy Point Defense
+                <img align="left" src="icons/units/BRNT3SHPD_icon.png" title="Ex-Catalyst unit icon" /><img align="right" src="icons/strategicicons/icon_experimental_generic_rest.png" title="icon_experimental_generic" />Ex-Catalyst<br />Tech 3 Super Heavy Point Defense
             </th>
         </tr>
     </thead>

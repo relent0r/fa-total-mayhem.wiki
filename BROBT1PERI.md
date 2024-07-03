@@ -4,7 +4,7 @@
     <thead>
         <tr>
             <th align="left" colspan="2">
-                <img align="left" src="icons/units/unidentified_icon.png" title="Finther unit icon" /><img align="right" src="icons/strategicicons/icon_structure1_intel_rest.png" title="icon_structure1_intel" />Finther<br />Tech 1 HydroCarbon Perimeter Monitoring System
+                <img align="left" src="icons/units/BROBT1PERI_icon.png" title="Finther unit icon" /><img align="right" src="icons/strategicicons/icon_structure1_intel_rest.png" title="icon_structure1_intel" />Finther<br />Tech 1 HydroCarbon Perimeter Monitoring System
             </th>
         </tr>
     </thead>

@@ -4,7 +4,7 @@
     <thead>
         <tr>
             <th align="left" colspan="2">
-                <img align="left" src="icons/units/unidentified_icon.png" title="Athaamla unit icon" /><img align="right" src="icons/strategicicons/icon_structure3_directfire_rest.png" title="icon_structure3_directfire" />Athaamla<br />Tech 3 Heavy Point Defense
+                <img align="left" src="icons/units/BRPT3PD_icon.png" title="Athaamla unit icon" /><img align="right" src="icons/strategicicons/icon_structure3_directfire_rest.png" title="icon_structure3_directfire" />Athaamla<br />Tech 3 Heavy Point Defense
             </th>
         </tr>
     </thead>

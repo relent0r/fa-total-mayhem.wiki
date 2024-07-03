@@ -4,7 +4,7 @@
     <thead>
         <tr>
             <th align="left" colspan="2">
-                <img align="left" src="icons/units/unidentified_icon.png" title="Flying Beauty unit icon" /><img align="right" src="icons/strategicicons/icon_land1_engineer_rest.png" title="icon_land1_engineer" />Flying Beauty<br />Tech 1 Engineering Drone
+                <img align="left" src="icons/units/BROAT1ENGINEERDRONE_icon.png" title="Flying Beauty unit icon" /><img align="right" src="icons/strategicicons/icon_land1_engineer_rest.png" title="icon_land1_engineer" />Flying Beauty<br />Tech 1 Engineering Drone
             </th>
         </tr>
     </thead>

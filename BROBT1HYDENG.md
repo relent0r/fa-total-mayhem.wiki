@@ -4,7 +4,7 @@
     <thead>
         <tr>
             <th align="left" colspan="2">
-                <img align="left" src="icons/units/unidentified_icon.png" title="Mastermind unit icon" /><img align="right" src="icons/strategicicons/icon_structure1_engineer_rest.png" title="icon_structure1_engineer" />Mastermind<br />Tech 1 HydroCarbon Engineering Station
+                <img align="left" src="icons/units/BROBT1HYDENG_icon.png" title="Mastermind unit icon" /><img align="right" src="icons/strategicicons/icon_structure1_engineer_rest.png" title="icon_structure1_engineer" />Mastermind<br />Tech 1 HydroCarbon Engineering Station
             </th>
         </tr>
     </thead>

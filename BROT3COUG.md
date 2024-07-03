@@ -4,7 +4,7 @@
     <thead>
         <tr>
             <th align="left" colspan="2">
-                <img align="left" src="icons/units/unidentified_icon.png" title="Cougar unit icon" /><img align="right" src="icons/strategicicons/icon_experimental_generic_rest.png" title="icon_experimental_generic" />Cougar<br />Experimental Light Mech
+                <img align="left" src="icons/units/BROT3COUG_icon.png" title="Cougar unit icon" /><img align="right" src="icons/strategicicons/icon_experimental_generic_rest.png" title="icon_experimental_generic" />Cougar<br />Experimental Light Mech
             </th>
         </tr>
     </thead>

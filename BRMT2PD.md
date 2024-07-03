@@ -4,7 +4,7 @@
     <thead>
         <tr>
             <th align="left" colspan="2">
-                <img align="left" src="icons/units/unidentified_icon.png" title="Sabertooth unit icon" /><img align="right" src="icons/strategicicons/icon_structure2_directfire_rest.png" title="icon_structure2_directfire" />Sabertooth<br />Tech 2 Heavy Point Defense
+                <img align="left" src="icons/units/BRMT2PD_icon.png" title="Sabertooth unit icon" /><img align="right" src="icons/strategicicons/icon_structure2_directfire_rest.png" title="icon_structure2_directfire" />Sabertooth<br />Tech 2 Heavy Point Defense
             </th>
         </tr>
     </thead>

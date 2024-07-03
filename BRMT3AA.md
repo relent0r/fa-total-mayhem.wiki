@@ -4,7 +4,7 @@
     <thead>
         <tr>
             <th align="left" colspan="2">
-                <img align="left" src="icons/units/unidentified_icon.png" title="Sentinel unit icon" /><img align="right" src="icons/strategicicons/icon_land3_antiair_rest.png" title="icon_land3_antiair" />Sentinel<br />Tech 3 Mobile Anti-Air
+                <img align="left" src="icons/units/BRMT3AA_icon.png" title="Sentinel unit icon" /><img align="right" src="icons/strategicicons/icon_land3_antiair_rest.png" title="icon_land3_antiair" />Sentinel<br />Tech 3 Mobile Anti-Air
             </th>
         </tr>
     </thead>

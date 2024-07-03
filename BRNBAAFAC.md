@@ -4,7 +4,7 @@
     <thead>
         <tr>
             <th align="left" colspan="2">
-                <img align="left" src="icons/units/unidentified_icon.png" title="Sky-Force unit icon" /><img align="right" src="icons/strategicicons/icon_structure1_antiair_rest.png" title="icon_structure1_antiair" />Sky-Force<br />Tech 1 HydroCarbon Anti-Air Perimeter Control System
+                <img align="left" src="icons/units/BRNBAAFAC_icon.png" title="Sky-Force unit icon" /><img align="right" src="icons/strategicicons/icon_structure1_antiair_rest.png" title="icon_structure1_antiair" />Sky-Force<br />Tech 1 HydroCarbon Anti-Air Perimeter Control System
             </th>
         </tr>
     </thead>
