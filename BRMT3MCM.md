@@ -4,7 +4,7 @@
     <thead>
         <tr>
             <th align="left" colspan="2">
-                <img align="left" src="icons/units/unidentified_icon.png" title="MadCat unit icon" /><img align="right" src="icons/strategicicons/icon_experimental_generic_rest.png" title="icon_experimental_generic" />MadCat<br />Experimental Heavy Mech
+                <img align="left" src="icons/units/BRMT3MCM_icon.png" title="MadCat unit icon" /><img align="right" src="icons/strategicicons/icon_experimental_generic_rest.png" title="icon_experimental_generic" />MadCat<br />Experimental Heavy Mech
             </th>
         </tr>
     </thead>

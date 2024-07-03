@@ -4,7 +4,7 @@
     <thead>
         <tr>
             <th align="left" colspan="2">
-                <img align="left" src="icons/units/unidentified_icon.png" title="Fate MK2 unit icon" /><img align="right" src="icons/strategicicons/icon_land1_directfire_rest.png" title="icon_land1_directfire" />Fate MK2<br />Tech 1 Advanced Battle Tank
+                <img align="left" src="icons/units/BROT1BTT2_icon.png" title="Fate MK2 unit icon" /><img align="right" src="icons/strategicicons/icon_land1_directfire_rest.png" title="icon_land1_directfire" />Fate MK2<br />Tech 1 Advanced Battle Tank
             </th>
         </tr>
     </thead>

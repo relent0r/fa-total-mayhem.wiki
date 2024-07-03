@@ -4,7 +4,7 @@
     <thead>
         <tr>
             <th align="left" colspan="2">
-                <img align="left" src="icons/units/unidentified_icon.png" title="Twilight unit icon" /><img align="right" src="icons/strategicicons/icon_fighter2_directfire_rest.png" title="icon_fighter2_directfire" />Twilight<br />Tech 2 Fighter/Bomber
+                <img align="left" src="icons/units/BROAT2FIBO_icon.png" title="Twilight unit icon" /><img align="right" src="icons/strategicicons/icon_fighter2_directfire_rest.png" title="icon_fighter2_directfire" />Twilight<br />Tech 2 Fighter/Bomber
             </th>
         </tr>
     </thead>

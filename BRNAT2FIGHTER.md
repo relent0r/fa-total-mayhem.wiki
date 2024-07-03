@@ -4,7 +4,7 @@
     <thead>
         <tr>
             <th align="left" colspan="2">
-                <img align="left" src="icons/units/unidentified_icon.png" title="Vortec unit icon" /><img align="right" src="icons/strategicicons/icon_fighter2_antiair_rest.png" title="icon_fighter2_antiair" />Vortec<br />Tech 2 Fighter
+                <img align="left" src="icons/units/BRNAT2FIGHTER_icon.png" title="Vortec unit icon" /><img align="right" src="icons/strategicicons/icon_fighter2_antiair_rest.png" title="icon_fighter2_antiair" />Vortec<br />Tech 2 Fighter
             </th>
         </tr>
     </thead>

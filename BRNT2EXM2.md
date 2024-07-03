@@ -4,7 +4,7 @@
     <thead>
         <tr>
             <th align="left" colspan="2">
-                <img align="left" src="icons/units/unidentified_icon.png" title="Tomahawk unit icon" /><img align="right" src="icons/strategicicons/icon_experimental_generic_rest.png" title="icon_experimental_generic" />Tomahawk<br />Tech 2 Advanced Tactical Missile Launcher
+                <img align="left" src="icons/units/BRNT2EXM2_icon.png" title="Tomahawk unit icon" /><img align="right" src="icons/strategicicons/icon_experimental_generic_rest.png" title="icon_experimental_generic" />Tomahawk<br />Tech 2 Advanced Tactical Missile Launcher
             </th>
         </tr>
     </thead>

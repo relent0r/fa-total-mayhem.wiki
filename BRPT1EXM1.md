@@ -4,7 +4,7 @@
     <thead>
         <tr>
             <th align="left" colspan="2">
-                <img align="left" src="icons/units/unidentified_icon.png" title="Othazyne unit icon" /><img align="right" src="icons/strategicicons/icon_bot1_directfire_rest.png" title="icon_bot1_directfire" />Othazyne<br />Tech 1 Heavy Battle Bot
+                <img align="left" src="icons/units/BRPT1EXM1_icon.png" title="Othazyne unit icon" /><img align="right" src="icons/strategicicons/icon_bot1_directfire_rest.png" title="icon_bot1_directfire" />Othazyne<br />Tech 1 Heavy Battle Bot
             </th>
         </tr>
     </thead>

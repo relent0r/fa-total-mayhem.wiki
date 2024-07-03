@@ -4,7 +4,7 @@
     <thead>
         <tr>
             <th align="left" colspan="2">
-                <img align="left" src="icons/units/unidentified_icon.png" title="Hurricane unit icon" /><img align="right" src="icons/strategicicons/icon_experimental_generic_rest.png" title="icon_experimental_generic" />Hurricane<br />Tech 3 Advanced Battlemech
+                <img align="left" src="icons/units/BRNT3ADVBTBOT_icon.png" title="Hurricane unit icon" /><img align="right" src="icons/strategicicons/icon_experimental_generic_rest.png" title="icon_experimental_generic" />Hurricane<br />Tech 3 Advanced Battlemech
             </th>
         </tr>
     </thead>

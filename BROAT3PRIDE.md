@@ -4,7 +4,7 @@
     <thead>
         <tr>
             <th align="left" colspan="2">
-                <img align="left" src="icons/units/unidentified_icon.png" title="Illuminate Pride unit icon" /><img align="right" src="icons/strategicicons/icon_experimental_generic_rest.png" title="icon_experimental_generic" />Illuminate Pride<br />Prototype Flying Fortress
+                <img align="left" src="icons/units/BROAT3PRIDE_icon.png" title="Illuminate Pride unit icon" /><img align="right" src="icons/strategicicons/icon_experimental_generic_rest.png" title="icon_experimental_generic" />Illuminate Pride<br />Prototype Flying Fortress
             </th>
         </tr>
     </thead>

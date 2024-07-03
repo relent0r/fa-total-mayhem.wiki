@@ -1,7 +1,7 @@
 3 units have the <code>AIRSTAGINGPLATFORM</code> category.
 <table>
     <tr>
-        <td><a href="BRMBT1AIRST"><img src="icons/units/unidentified_icon.png" width="21px" /></a></td>
+        <td><a href="BRMBT1AIRST"><img src="icons/units/BRMBT1AIRST_icon.png" width="21px" /></a></td>
         <td><code>brmbt1airst</code></td>
         <td><a href="Total Mayhem"><img src="icons/mods/total-mayhem.png" width="21px" /></a></td>
         <td><a href="BRMBT1AIRST">Irondale: Tech 1 Air Staging Facility</a></td>

@@ -4,7 +4,7 @@
     <thead>
         <tr>
             <th align="left" colspan="2">
-                <img align="left" src="icons/units/unidentified_icon.png" title="Hydra unit icon" /><img align="right" src="icons/strategicicons/icon_land3_directfire_rest.png" title="icon_land3_directfire" />Hydra<br />Tech 3 Siege Mech
+                <img align="left" src="icons/units/BROT3HM_icon.png" title="Hydra unit icon" /><img align="right" src="icons/strategicicons/icon_land3_directfire_rest.png" title="icon_land3_directfire" />Hydra<br />Tech 3 Siege Mech
             </th>
         </tr>
     </thead>

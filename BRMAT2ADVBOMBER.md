@@ -4,7 +4,7 @@
     <thead>
         <tr>
             <th align="left" colspan="2">
-                <img align="left" src="icons/units/unidentified_icon.png" title="Eagle-Eye unit icon" /><img align="right" src="icons/strategicicons/icon_bomber2_directfire_rest.png" title="icon_bomber2_directfire" />Eagle-Eye<br />Tech 2 Advanced Stealth Bomber
+                <img align="left" src="icons/units/BRMAT2ADVBOMBER_icon.png" title="Eagle-Eye unit icon" /><img align="right" src="icons/strategicicons/icon_bomber2_directfire_rest.png" title="icon_bomber2_directfire" />Eagle-Eye<br />Tech 2 Advanced Stealth Bomber
             </th>
         </tr>
     </thead>

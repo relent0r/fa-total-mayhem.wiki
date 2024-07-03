@@ -4,7 +4,7 @@
     <thead>
         <tr>
             <th align="left" colspan="2">
-                <img align="left" src="icons/units/unidentified_icon.png" title="Templar unit icon" /><img align="right" src="icons/strategicicons/icon_experimental_generic_rest.png" title="icon_experimental_generic" />Templar<br />Tech 2 Advanced Tank Hunter
+                <img align="left" src="icons/units/BROT2EXTH_icon.png" title="Templar unit icon" /><img align="right" src="icons/strategicicons/icon_experimental_generic_rest.png" title="icon_experimental_generic" />Templar<br />Tech 2 Advanced Tank Hunter
             </th>
         </tr>
     </thead>

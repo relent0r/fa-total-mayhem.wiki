@@ -4,7 +4,7 @@
     <thead>
         <tr>
             <th align="left" colspan="2">
-                <img align="left" src="icons/units/unidentified_icon.png" title="Galaxy unit icon" /><img align="right" src="icons/strategicicons/icon_experimental_generic_rest.png" title="icon_experimental_generic" />Galaxy<br />Tech 2 Advanced AA Gunship
+                <img align="left" src="icons/units/BROAT2EXGS_icon.png" title="Galaxy unit icon" /><img align="right" src="icons/strategicicons/icon_experimental_generic_rest.png" title="icon_experimental_generic" />Galaxy<br />Tech 2 Advanced AA Gunship
             </th>
         </tr>
     </thead>

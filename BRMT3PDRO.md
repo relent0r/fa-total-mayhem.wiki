@@ -4,7 +4,7 @@
     <thead>
         <tr>
             <th align="left" colspan="2">
-                <img align="left" src="icons/units/unidentified_icon.png" title="Agronar unit icon" /><img align="right" src="icons/strategicicons/icon_structure3_directfire_rest.png" title="icon_structure3_directfire" />Agronar<br />Tech 3 Rocket Defense System
+                <img align="left" src="icons/units/BRMT3PDRO_icon.png" title="Agronar unit icon" /><img align="right" src="icons/strategicicons/icon_structure3_directfire_rest.png" title="icon_structure3_directfire" />Agronar<br />Tech 3 Rocket Defense System
             </th>
         </tr>
     </thead>

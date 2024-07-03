@@ -4,7 +4,7 @@
     <thead>
         <tr>
             <th align="left" colspan="2">
-                <img align="left" src="icons/units/unidentified_icon.png" title="Eruption unit icon" /><img align="right" src="icons/strategicicons/icon_land3_artillery_rest.png" title="icon_land3_artillery" />Eruption<br />Tech 3 Plasma Battery
+                <img align="left" src="icons/units/BROT3ML_icon.png" title="Eruption unit icon" /><img align="right" src="icons/strategicicons/icon_land3_artillery_rest.png" title="icon_land3_artillery" />Eruption<br />Tech 3 Plasma Battery
             </th>
         </tr>
     </thead>

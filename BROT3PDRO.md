@@ -4,7 +4,7 @@
     <thead>
         <tr>
             <th align="left" colspan="2">
-                <img align="left" src="icons/units/unidentified_icon.png" title="Zheela mk2 unit icon" /><img align="right" src="icons/strategicicons/icon_structure3_directfire_rest.png" title="icon_structure3_directfire" />Zheela mk2<br />Tech 3 Heavy Plasma Artillery Installation
+                <img align="left" src="icons/units/BROT3PDRO_icon.png" title="Zheela mk2 unit icon" /><img align="right" src="icons/strategicicons/icon_structure3_directfire_rest.png" title="icon_structure3_directfire" />Zheela mk2<br />Tech 3 Heavy Plasma Artillery Installation
             </th>
         </tr>
     </thead>

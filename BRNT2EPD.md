@@ -4,7 +4,7 @@
     <thead>
         <tr>
             <th align="left" colspan="2">
-                <img align="left" src="icons/units/unidentified_icon.png" title="Tower Boss MK2 unit icon" /><img align="right" src="icons/strategicicons/icon_experimental_generic_rest.png" title="icon_experimental_generic" />Tower Boss MK2<br />Tech 2 Experimental Plasmacannon
+                <img align="left" src="icons/units/BRNT2EPD_icon.png" title="Tower Boss MK2 unit icon" /><img align="right" src="icons/strategicicons/icon_experimental_generic_rest.png" title="icon_experimental_generic" />Tower Boss MK2<br />Tech 2 Experimental Plasmacannon
             </th>
         </tr>
     </thead>

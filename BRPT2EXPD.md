@@ -4,7 +4,7 @@
     <thead>
         <tr>
             <th align="left" colspan="2">
-                <img align="left" src="icons/units/unidentified_icon.png" title="Heth-Athala unit icon" /><img align="right" src="icons/strategicicons/icon_experimental_generic_rest.png" title="icon_experimental_generic" />Heth-Athala<br />Tech 2 Experimental Point Defense
+                <img align="left" src="icons/units/BRPT2EXPD_icon.png" title="Heth-Athala unit icon" /><img align="right" src="icons/strategicicons/icon_experimental_generic_rest.png" title="icon_experimental_generic" />Heth-Athala<br />Tech 2 Experimental Point Defense
             </th>
         </tr>
     </thead>

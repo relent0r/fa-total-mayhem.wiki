@@ -4,7 +4,7 @@
     <thead>
         <tr>
             <th align="left" colspan="2">
-                <img align="left" src="icons/units/unidentified_icon.png" title="Ia-Usla unit icon" /><img align="right" src="icons/strategicicons/icon_experimental_generic_rest.png" title="icon_experimental_generic" />Ia-Usla<br />Tech 1 Advanced Gunship
+                <img align="left" src="icons/units/BRPAT1EXGUNSHIP_icon.png" title="Ia-Usla unit icon" /><img align="right" src="icons/strategicicons/icon_experimental_generic_rest.png" title="icon_experimental_generic" />Ia-Usla<br />Tech 1 Advanced Gunship
             </th>
         </tr>
     </thead>

@@ -4,7 +4,7 @@
     <thead>
         <tr>
             <th align="left" colspan="2">
-                <img align="left" src="icons/units/unidentified_icon.png" title="Aes unit icon" /><img align="right" src="icons/strategicicons/icon_bot1_directfire_rest.png" title="icon_bot1_directfire" />Aes<br />Tech 1 Light Battle Mech
+                <img align="left" src="icons/units/BRMT1BM2_icon.png" title="Aes unit icon" /><img align="right" src="icons/strategicicons/icon_bot1_directfire_rest.png" title="icon_bot1_directfire" />Aes<br />Tech 1 Light Battle Mech
             </th>
         </tr>
     </thead>
