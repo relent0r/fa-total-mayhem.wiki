@@ -4,7 +4,7 @@
     <thead>
         <tr>
             <th align="left" colspan="2">
-                <img align="left" src="icons/units/BRPT2BTBOT_icon.png" title="Iltha unit icon" /><img align="right" src="icons/strategicicons/icon_land2_directfire_rest.png" title="icon_land2_directfire" />Iltha<br />Tech 2 Heavy Battle Bot
+                <img align="left" src="icons/units/unidentified_icon.png" title="Iltha unit icon" /><img align="right" src="icons/strategicicons/icon_land2_directfire_rest.png" title="icon_land2_directfire" />Iltha<br />Tech 2 Heavy Battle Bot
             </th>
         </tr>
     </thead>

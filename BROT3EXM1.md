@@ -4,7 +4,7 @@
     <thead>
         <tr>
             <th align="left" colspan="2">
-                <img align="left" src="icons/units/BROT3EXM1_icon.png" title="Granite unit icon" /><img align="right" src="icons/strategicicons/icon_experimental_generic_rest.png" title="icon_experimental_generic" />Granite<br />Tech 3 Advanced Support Tank
+                <img align="left" src="icons/units/unidentified_icon.png" title="Granite unit icon" /><img align="right" src="icons/strategicicons/icon_experimental_generic_rest.png" title="icon_experimental_generic" />Granite<br />Tech 3 Advanced Support Tank
             </th>
         </tr>
     </thead>

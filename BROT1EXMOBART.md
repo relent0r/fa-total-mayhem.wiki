@@ -4,7 +4,7 @@
     <thead>
         <tr>
             <th align="left" colspan="2">
-                <img align="left" src="icons/units/BROT1EXMOBART_icon.png" title="Starfall unit icon" /><img align="right" src="icons/strategicicons/icon_experimental_generic_rest.png" title="icon_experimental_generic" />Starfall<br />Tech 1 Advanced Mobile Artillery
+                <img align="left" src="icons/units/unidentified_icon.png" title="Starfall unit icon" /><img align="right" src="icons/strategicicons/icon_experimental_generic_rest.png" title="icon_experimental_generic" />Starfall<br />Tech 1 Advanced Mobile Artillery
             </th>
         </tr>
     </thead>

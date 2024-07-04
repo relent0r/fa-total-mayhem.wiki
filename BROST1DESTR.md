@@ -4,7 +4,7 @@
     <thead>
         <tr>
             <th align="left" colspan="2">
-                <img align="left" src="icons/units/BROST1DESTR_icon.png" title="Chronos Class unit icon" /><img align="right" src="icons/strategicicons/icon_ship1_antinavy_rest.png" title="icon_ship1_antinavy" />Chronos Class<br />Tech 1 Destroyer
+                <img align="left" src="icons/units/unidentified_icon.png" title="Chronos Class unit icon" /><img align="right" src="icons/strategicicons/icon_ship1_antinavy_rest.png" title="icon_ship1_antinavy" />Chronos Class<br />Tech 1 Destroyer
             </th>
         </tr>
     </thead>

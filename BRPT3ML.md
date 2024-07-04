@@ -4,7 +4,7 @@
     <thead>
         <tr>
             <th align="left" colspan="2">
-                <img align="left" src="icons/units/BRPT3ML_icon.png" title="Heth-Zthuha unit icon" /><img align="right" src="icons/strategicicons/icon_land3_artillery_rest.png" title="icon_land3_artillery" />Heth-Zthuha<br />Tech 3 Thau Battery
+                <img align="left" src="icons/units/unidentified_icon.png" title="Heth-Zthuha unit icon" /><img align="right" src="icons/strategicicons/icon_land3_artillery_rest.png" title="icon_land3_artillery" />Heth-Zthuha<br />Tech 3 Thau Battery
             </th>
         </tr>
     </thead>

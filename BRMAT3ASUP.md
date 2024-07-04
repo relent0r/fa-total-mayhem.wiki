@@ -4,7 +4,7 @@
     <thead>
         <tr>
             <th align="left" colspan="2">
-                <img align="left" src="icons/units/BRMAT3ASUP_icon.png" title="Cobra unit icon" /><img align="right" src="icons/strategicicons/icon_fighter3_directfire_rest.png" title="icon_fighter3_directfire" />Cobra<br />Tech 3 Multi-Purpose Fighter
+                <img align="left" src="icons/units/unidentified_icon.png" title="Cobra unit icon" /><img align="right" src="icons/strategicicons/icon_fighter3_directfire_rest.png" title="icon_fighter3_directfire" />Cobra<br />Tech 3 Multi-Purpose Fighter
             </th>
         </tr>
     </thead>

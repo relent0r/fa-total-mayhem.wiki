@@ -4,7 +4,7 @@
     <thead>
         <tr>
             <th align="left" colspan="2">
-                <img align="left" src="icons/units/BRNT2EXLM_icon.png" title="Firestorm unit icon" /><img align="right" src="icons/strategicicons/icon_experimental_generic_rest.png" title="icon_experimental_generic" />Firestorm<br />Tech 2 Advanced Light Assault Mech
+                <img align="left" src="icons/units/unidentified_icon.png" title="Firestorm unit icon" /><img align="right" src="icons/strategicicons/icon_experimental_generic_rest.png" title="icon_experimental_generic" />Firestorm<br />Tech 2 Advanced Light Assault Mech
             </th>
         </tr>
     </thead>

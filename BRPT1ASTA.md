@@ -4,7 +4,7 @@
     <thead>
         <tr>
             <th align="left" colspan="2">
-                <img align="left" src="icons/units/BRPT1ASTA_icon.png" title="Hethistle-ve unit icon" /><img align="right" src="icons/strategicicons/icon_land1_directfire_rest.png" title="icon_land1_directfire" />Hethistle-ve<br />Tech 1 Assault Tank
+                <img align="left" src="icons/units/unidentified_icon.png" title="Hethistle-ve unit icon" /><img align="right" src="icons/strategicicons/icon_land1_directfire_rest.png" title="icon_land1_directfire" />Hethistle-ve<br />Tech 1 Assault Tank
             </th>
         </tr>
     </thead>

@@ -4,7 +4,7 @@
     <thead>
         <tr>
             <th align="left" colspan="2">
-                <img align="left" src="icons/units/BROT1EXTANK_icon.png" title="Tridymite unit icon" /><img align="right" src="icons/strategicicons/icon_experimental_generic_rest.png" title="icon_experimental_generic" />Tridymite<br />Tech 1 Advanced Battle Tank
+                <img align="left" src="icons/units/unidentified_icon.png" title="Tridymite unit icon" /><img align="right" src="icons/strategicicons/icon_experimental_generic_rest.png" title="icon_experimental_generic" />Tridymite<br />Tech 1 Advanced Battle Tank
             </th>
         </tr>
     </thead>

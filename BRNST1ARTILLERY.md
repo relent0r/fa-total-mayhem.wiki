@@ -4,7 +4,7 @@
     <thead>
         <tr>
             <th align="left" colspan="2">
-                <img align="left" src="icons/units/BRNST1ARTILLERY_icon.png" title="Polestar Class unit icon" /><img align="right" src="icons/strategicicons/icon_ship1_antinavy_rest.png" title="icon_ship1_antinavy" />Polestar Class<br />Tech 1 Artilleryship
+                <img align="left" src="icons/units/unidentified_icon.png" title="Polestar Class unit icon" /><img align="right" src="icons/strategicicons/icon_ship1_antinavy_rest.png" title="icon_ship1_antinavy" />Polestar Class<br />Tech 1 Artilleryship
             </th>
         </tr>
     </thead>

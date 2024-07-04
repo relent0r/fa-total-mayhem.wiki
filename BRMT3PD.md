@@ -4,7 +4,7 @@
     <thead>
         <tr>
             <th align="left" colspan="2">
-                <img align="left" src="icons/units/BRMT3PD_icon.png" title="Tripple Threat unit icon" /><img align="right" src="icons/strategicicons/icon_structure3_directfire_rest.png" title="icon_structure3_directfire" />Tripple Threat<br />Tech 3 Heavy Point Defense
+                <img align="left" src="icons/units/unidentified_icon.png" title="Tripple Threat unit icon" /><img align="right" src="icons/strategicicons/icon_structure3_directfire_rest.png" title="icon_structure3_directfire" />Tripple Threat<br />Tech 3 Heavy Point Defense
             </th>
         </tr>
     </thead>

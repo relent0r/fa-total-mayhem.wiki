@@ -4,7 +4,7 @@
     <thead>
         <tr>
             <th align="left" colspan="2">
-                <img align="left" src="icons/units/unidentified_icon.png" title="Vulture unit icon" /><img align="right" src="icons/strategicicons/icon_experimental_generic_rest.png" title="icon_experimental_generic" />Vulture<br />Experimental Medium Mech
+                <img align="left" src="icons/units/BRMT3VUL_icon.png" title="Vulture unit icon" /><img align="right" src="icons/strategicicons/icon_experimental_generic_rest.png" title="icon_experimental_generic" />Vulture<br />Experimental Medium Mech
             </th>
         </tr>
     </thead>

@@ -4,7 +4,7 @@
     <thead>
         <tr>
             <th align="left" colspan="2">
-                <img align="left" src="icons/units/BRNT1HTT2_icon.png" title="Predator MK2 unit icon" /><img align="right" src="icons/strategicicons/icon_land1_directfire_rest.png" title="icon_land1_directfire" />Predator MK2<br />Tech 1 Heavy Tank
+                <img align="left" src="icons/units/unidentified_icon.png" title="Predator MK2 unit icon" /><img align="right" src="icons/strategicicons/icon_land1_directfire_rest.png" title="icon_land1_directfire" />Predator MK2<br />Tech 1 Heavy Tank
             </th>
         </tr>
     </thead>

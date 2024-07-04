@@ -4,7 +4,7 @@
     <thead>
         <tr>
             <th align="left" colspan="2">
-                <img align="left" src="icons/units/BRMT3EXBM_icon.png" title="Exemplar unit icon" /><img align="right" src="icons/strategicicons/icon_experimental_generic_rest.png" title="icon_experimental_generic" />Exemplar<br />Experimental Battle Spiderbot
+                <img align="left" src="icons/units/unidentified_icon.png" title="Exemplar unit icon" /><img align="right" src="icons/strategicicons/icon_experimental_generic_rest.png" title="icon_experimental_generic" />Exemplar<br />Experimental Battle Spiderbot
             </th>
         </tr>
     </thead>

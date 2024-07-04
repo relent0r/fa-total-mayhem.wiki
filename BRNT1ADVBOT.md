@@ -4,7 +4,7 @@
     <thead>
         <tr>
             <th align="left" colspan="2">
-                <img align="left" src="icons/units/BRNT1ADVBOT_icon.png" title="Warden unit icon" /><img align="right" src="icons/strategicicons/icon_experimental_generic_rest.png" title="icon_experimental_generic" />Warden<br />Tech 1 Advanced Battle Bot
+                <img align="left" src="icons/units/unidentified_icon.png" title="Warden unit icon" /><img align="right" src="icons/strategicicons/icon_experimental_generic_rest.png" title="icon_experimental_generic" />Warden<br />Tech 1 Advanced Battle Bot
             </th>
         </tr>
     </thead>

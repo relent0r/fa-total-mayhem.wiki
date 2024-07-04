@@ -4,7 +4,7 @@
     <thead>
         <tr>
             <th align="left" colspan="2">
-                <img align="left" src="icons/units/BRNT3SHBM_icon.png" title="Mayhem II unit icon" /><img align="right" src="icons/strategicicons/icon_experimental_generic_rest.png" title="icon_experimental_generic" />Mayhem II<br />Experimental Heavy Battlemech
+                <img align="left" src="icons/units/unidentified_icon.png" title="Mayhem II unit icon" /><img align="right" src="icons/strategicicons/icon_experimental_generic_rest.png" title="icon_experimental_generic" />Mayhem II<br />Experimental Heavy Battlemech
             </th>
         </tr>
     </thead>

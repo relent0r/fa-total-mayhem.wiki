@@ -4,7 +4,7 @@
     <thead>
         <tr>
             <th align="left" colspan="2">
-                <img align="left" src="icons/units/BRNAT3AIRSUP_icon.png" title="Falcon unit icon" /><img align="right" src="icons/strategicicons/icon_fighter3_antiair_rest.png" title="icon_fighter3_antiair" />Falcon<br />Tech 3 Stealth Fighter
+                <img align="left" src="icons/units/unidentified_icon.png" title="Falcon unit icon" /><img align="right" src="icons/strategicicons/icon_fighter3_antiair_rest.png" title="icon_fighter3_antiair" />Falcon<br />Tech 3 Stealth Fighter
             </th>
         </tr>
     </thead>

@@ -4,7 +4,7 @@
     <thead>
         <tr>
             <th align="left" colspan="2">
-                <img align="left" src="icons/units/BRNST2ADVBATTLESHIP_icon.png" title="Refiner Class unit icon" /><img align="right" src="icons/strategicicons/icon_experimental_generic_rest.png" title="icon_experimental_generic" />Refiner Class<br />Tech 2 Advanced Battleship
+                <img align="left" src="icons/units/unidentified_icon.png" title="Refiner Class unit icon" /><img align="right" src="icons/strategicicons/icon_experimental_generic_rest.png" title="icon_experimental_generic" />Refiner Class<br />Tech 2 Advanced Battleship
             </th>
         </tr>
     </thead>

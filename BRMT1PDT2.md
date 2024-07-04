@@ -4,7 +4,7 @@
     <thead>
         <tr>
             <th align="left" colspan="2">
-                <img align="left" src="icons/units/BRMT1PDT2_icon.png" title="Coyote MK2 unit icon" /><img align="right" src="icons/strategicicons/icon_structure1_directfire_rest.png" title="icon_structure1_directfire" />Coyote MK2<br />Tech 1 Heavy Point Defense
+                <img align="left" src="icons/units/unidentified_icon.png" title="Coyote MK2 unit icon" /><img align="right" src="icons/strategicicons/icon_structure1_directfire_rest.png" title="icon_structure1_directfire" />Coyote MK2<br />Tech 1 Heavy Point Defense
             </th>
         </tr>
     </thead>

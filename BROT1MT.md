@@ -4,7 +4,7 @@
     <thead>
         <tr>
             <th align="left" colspan="2">
-                <img align="left" src="icons/units/BROT1MT_icon.png" title="Lintea MK1 unit icon" /><img align="right" src="icons/strategicicons/icon_land1_directfire_rest.png" title="icon_land1_directfire" />Lintea MK1<br />Tech 1 Medium Tank
+                <img align="left" src="icons/units/unidentified_icon.png" title="Lintea MK1 unit icon" /><img align="right" src="icons/strategicicons/icon_land1_directfire_rest.png" title="icon_land1_directfire" />Lintea MK1<br />Tech 1 Medium Tank
             </th>
         </tr>
     </thead>

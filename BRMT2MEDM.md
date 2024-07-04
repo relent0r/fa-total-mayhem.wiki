@@ -4,7 +4,7 @@
     <thead>
         <tr>
             <th align="left" colspan="2">
-                <img align="left" src="icons/units/unidentified_icon.png" title="Pyrite unit icon" /><img align="right" src="icons/strategicicons/icon_experimental_generic_rest.png" title="icon_experimental_generic" />Pyrite<br />Tech 2 Advanced Riot Bot
+                <img align="left" src="icons/units/BRMT2MEDM_icon.png" title="Pyrite unit icon" /><img align="right" src="icons/strategicicons/icon_experimental_generic_rest.png" title="icon_experimental_generic" />Pyrite<br />Tech 2 Advanced Riot Bot
             </th>
         </tr>
     </thead>

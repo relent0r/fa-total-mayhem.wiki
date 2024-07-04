@@ -4,7 +4,7 @@
     <thead>
         <tr>
             <th align="left" colspan="2">
-                <img align="left" src="icons/units/unidentified_icon.png" title="Refuel & Repair unit icon" /><img align="right" src="icons/strategicicons/icon_structure1_air_rest.png" title="icon_structure1_air" />Refuel & Repair<br />Tech 1 Air Staging Facility
+                <img align="left" src="icons/units/BRNBT1AIRST_icon.png" title="Refuel & Repair unit icon" /><img align="right" src="icons/strategicicons/icon_structure1_air_rest.png" title="icon_structure1_air" />Refuel & Repair<br />Tech 1 Air Staging Facility
             </th>
         </tr>
     </thead>

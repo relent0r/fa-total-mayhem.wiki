@@ -4,7 +4,7 @@
     <thead>
         <tr>
             <th align="left" colspan="2">
-                <img align="left" src="icons/units/BRNT3BLASP_icon.png" title="Blood Asp unit icon" /><img align="right" src="icons/strategicicons/icon_experimental_generic_rest.png" title="icon_experimental_generic" />Blood Asp<br />Experimental Heavy Mech
+                <img align="left" src="icons/units/unidentified_icon.png" title="Blood Asp unit icon" /><img align="right" src="icons/strategicicons/icon_experimental_generic_rest.png" title="icon_experimental_generic" />Blood Asp<br />Experimental Heavy Mech
             </th>
         </tr>
     </thead>

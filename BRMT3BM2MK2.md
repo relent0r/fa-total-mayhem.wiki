@@ -4,7 +4,7 @@
     <thead>
         <tr>
             <th align="left" colspan="2">
-                <img align="left" src="icons/units/BRMT3BM2MK2_icon.png" title="Destructor unit icon" /><img align="right" src="icons/strategicicons/icon_bot3_directfire_rest.png" title="icon_bot3_directfire" />Destructor<br />Tech 3 Heavy Battle Mech
+                <img align="left" src="icons/units/unidentified_icon.png" title="Destructor unit icon" /><img align="right" src="icons/strategicicons/icon_bot3_directfire_rest.png" title="icon_bot3_directfire" />Destructor<br />Tech 3 Heavy Battle Mech
             </th>
         </tr>
     </thead>

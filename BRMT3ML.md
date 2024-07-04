@@ -4,7 +4,7 @@
     <thead>
         <tr>
             <th align="left" colspan="2">
-                <img align="left" src="icons/units/BRMT3ML_icon.png" title="Scarlet unit icon" /><img align="right" src="icons/strategicicons/icon_land3_missile_rest.png" title="icon_land3_missile" />Scarlet<br />Tech 3 Rocket Battery
+                <img align="left" src="icons/units/unidentified_icon.png" title="Scarlet unit icon" /><img align="right" src="icons/strategicicons/icon_land3_missile_rest.png" title="icon_land3_missile" />Scarlet<br />Tech 3 Rocket Battery
             </th>
         </tr>
     </thead>

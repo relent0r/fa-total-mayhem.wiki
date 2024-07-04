@@ -4,7 +4,7 @@
     <thead>
         <tr>
             <th align="left" colspan="2">
-                <img align="left" src="icons/units/BRNBT1HART_icon.png" title="Mortimer unit icon" /><img align="right" src="icons/strategicicons/icon_structure1_artillery_rest.png" title="icon_structure1_artillery" />Mortimer<br />Tech 1 Heavy Artillery Installation
+                <img align="left" src="icons/units/unidentified_icon.png" title="Mortimer unit icon" /><img align="right" src="icons/strategicicons/icon_structure1_artillery_rest.png" title="icon_structure1_artillery" />Mortimer<br />Tech 1 Heavy Artillery Installation
             </th>
         </tr>
     </thead>

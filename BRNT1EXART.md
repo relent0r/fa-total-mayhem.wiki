@@ -4,7 +4,7 @@
     <thead>
         <tr>
             <th align="left" colspan="2">
-                <img align="left" src="icons/units/BRNT1EXART_icon.png" title="Lumberjack unit icon" /><img align="right" src="icons/strategicicons/icon_structure1_artillery_rest.png" title="icon_structure1_artillery" />Lumberjack<br />Tech 1 Experimental Artillery Installation
+                <img align="left" src="icons/units/unidentified_icon.png" title="Lumberjack unit icon" /><img align="right" src="icons/strategicicons/icon_structure1_artillery_rest.png" title="icon_structure1_artillery" />Lumberjack<br />Tech 1 Experimental Artillery Installation
             </th>
         </tr>
     </thead>

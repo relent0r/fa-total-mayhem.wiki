@@ -4,7 +4,7 @@
     <thead>
         <tr>
             <th align="left" colspan="2">
-                <img align="left" src="icons/units/BRMT1ADVART_icon.png" title="Dominion unit icon" /><img align="right" src="icons/strategicicons/icon_structure1_artillery_rest.png" title="icon_structure1_artillery" />Dominion<br />Tech 1 Advanced Rapid-Fire Artillery
+                <img align="left" src="icons/units/unidentified_icon.png" title="Dominion unit icon" /><img align="right" src="icons/strategicicons/icon_structure1_artillery_rest.png" title="icon_structure1_artillery" />Dominion<br />Tech 1 Advanced Rapid-Fire Artillery
             </th>
         </tr>
     </thead>

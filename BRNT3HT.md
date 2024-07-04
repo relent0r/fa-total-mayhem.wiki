@@ -4,7 +4,7 @@
     <thead>
         <tr>
             <th align="left" colspan="2">
-                <img align="left" src="icons/units/BRNT3HT_icon.png" title="Crawler unit icon" /><img align="right" src="icons/strategicicons/icon_land3_directfire_rest.png" title="icon_land3_directfire" />Crawler<br />Tech 3 Heavy Tank
+                <img align="left" src="icons/units/unidentified_icon.png" title="Crawler unit icon" /><img align="right" src="icons/strategicicons/icon_land3_directfire_rest.png" title="icon_land3_directfire" />Crawler<br />Tech 3 Heavy Tank
             </th>
         </tr>
     </thead>

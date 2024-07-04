@@ -4,7 +4,7 @@
     <thead>
         <tr>
             <th align="left" colspan="2">
-                <img align="left" src="icons/units/BRNST1BATTLESHIP_icon.png" title="Meridian Class unit icon" /><img align="right" src="icons/strategicicons/icon_ship1_antinavy_rest.png" title="icon_ship1_antinavy" />Meridian Class<br />Tech 1 Battleship
+                <img align="left" src="icons/units/unidentified_icon.png" title="Meridian Class unit icon" /><img align="right" src="icons/strategicicons/icon_ship1_antinavy_rest.png" title="icon_ship1_antinavy" />Meridian Class<br />Tech 1 Battleship
             </th>
         </tr>
     </thead>

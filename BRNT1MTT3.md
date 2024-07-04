@@ -4,7 +4,7 @@
     <thead>
         <tr>
             <th align="left" colspan="2">
-                <img align="left" src="icons/units/BRNT1MTT3_icon.png" title="Marmor MK3 unit icon" /><img align="right" src="icons/strategicicons/icon_land1_directfire_rest.png" title="icon_land1_directfire" />Marmor MK3<br />Tech 1 Medium Tank
+                <img align="left" src="icons/units/unidentified_icon.png" title="Marmor MK3 unit icon" /><img align="right" src="icons/strategicicons/icon_land1_directfire_rest.png" title="icon_land1_directfire" />Marmor MK3<br />Tech 1 Medium Tank
             </th>
         </tr>
     </thead>

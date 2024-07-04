@@ -4,7 +4,7 @@
     <thead>
         <tr>
             <th align="left" colspan="2">
-                <img align="left" src="icons/units/BRNT2BM_icon.png" title="Banshee unit icon" /><img align="right" src="icons/strategicicons/icon_experimental_generic_rest.png" title="icon_experimental_generic" />Banshee<br />Tech 2 Advanced Gatling Mech
+                <img align="left" src="icons/units/unidentified_icon.png" title="Banshee unit icon" /><img align="right" src="icons/strategicicons/icon_experimental_generic_rest.png" title="icon_experimental_generic" />Banshee<br />Tech 2 Advanced Gatling Mech
             </th>
         </tr>
     </thead>

@@ -4,7 +4,7 @@
     <thead>
         <tr>
             <th align="left" colspan="2">
-                <img align="left" src="icons/units/BRNT3ARGUS_icon.png" title="Argus unit icon" /><img align="right" src="icons/strategicicons/icon_experimental_generic_rest.png" title="icon_experimental_generic" />Argus<br />Experimental Battlemech
+                <img align="left" src="icons/units/unidentified_icon.png" title="Argus unit icon" /><img align="right" src="icons/strategicicons/icon_experimental_generic_rest.png" title="icon_experimental_generic" />Argus<br />Experimental Battlemech
             </th>
         </tr>
     </thead>

@@ -4,7 +4,7 @@
     <thead>
         <tr>
             <th align="left" colspan="2">
-                <img align="left" src="icons/units/BRMST1BATTLECRUISER_icon.png" title="Coelacanth Class unit icon" /><img align="right" src="icons/strategicicons/icon_ship1_antinavy_rest.png" title="icon_ship1_antinavy" />Coelacanth Class<br />Tech 1 Battlecruiser
+                <img align="left" src="icons/units/unidentified_icon.png" title="Coelacanth Class unit icon" /><img align="right" src="icons/strategicicons/icon_ship1_antinavy_rest.png" title="icon_ship1_antinavy" />Coelacanth Class<br />Tech 1 Battlecruiser
             </th>
         </tr>
     </thead>

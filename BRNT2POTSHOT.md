@@ -4,7 +4,7 @@
     <thead>
         <tr>
             <th align="left" colspan="2">
-                <img align="left" src="icons/units/BRNT2POTSHOT_icon.png" title="Pot Shot unit icon" /><img align="right" src="icons/strategicicons/icon_land2_artillery_rest.png" title="icon_land2_artillery" />Pot Shot<br />Tech 2 Medium Artillery
+                <img align="left" src="icons/units/unidentified_icon.png" title="Pot Shot unit icon" /><img align="right" src="icons/strategicicons/icon_land2_artillery_rest.png" title="icon_land2_artillery" />Pot Shot<br />Tech 2 Medium Artillery
             </th>
         </tr>
     </thead>

@@ -4,7 +4,7 @@
     <thead>
         <tr>
             <th align="left" colspan="2">
-                <img align="left" src="icons/units/BRNT1EXPDT2_icon.png" title="Mayor MK2 unit icon" /><img align="right" src="icons/strategicicons/icon_experimental_generic_rest.png" title="icon_experimental_generic" />Mayor MK2<br />Tech 1 Experimental Gatling Defense System
+                <img align="left" src="icons/units/unidentified_icon.png" title="Mayor MK2 unit icon" /><img align="right" src="icons/strategicicons/icon_experimental_generic_rest.png" title="icon_experimental_generic" />Mayor MK2<br />Tech 1 Experimental Gatling Defense System
             </th>
         </tr>
     </thead>

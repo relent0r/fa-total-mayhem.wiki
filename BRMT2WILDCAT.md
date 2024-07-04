@@ -4,7 +4,7 @@
     <thead>
         <tr>
             <th align="left" colspan="2">
-                <img align="left" src="icons/units/BRMT2WILDCAT_icon.png" title="WildCat unit icon" /><img align="right" src="icons/strategicicons/icon_experimental_generic_rest.png" title="icon_experimental_generic" />WildCat<br />Tech 2 Advanced Gatling Mech
+                <img align="left" src="icons/units/unidentified_icon.png" title="WildCat unit icon" /><img align="right" src="icons/strategicicons/icon_experimental_generic_rest.png" title="icon_experimental_generic" />WildCat<br />Tech 2 Advanced Gatling Mech
             </th>
         </tr>
     </thead>

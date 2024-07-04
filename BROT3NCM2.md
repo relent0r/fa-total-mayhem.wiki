@@ -4,7 +4,7 @@
     <thead>
         <tr>
             <th align="left" colspan="2">
-                <img align="left" src="icons/units/BROT3NCM2_icon.png" title="NovaCat II unit icon" /><img align="right" src="icons/strategicicons/icon_experimental_generic_rest.png" title="icon_experimental_generic" />NovaCat II<br />Experimental Battle Mech
+                <img align="left" src="icons/units/unidentified_icon.png" title="NovaCat II unit icon" /><img align="right" src="icons/strategicicons/icon_experimental_generic_rest.png" title="icon_experimental_generic" />NovaCat II<br />Experimental Battle Mech
             </th>
         </tr>
     </thead>

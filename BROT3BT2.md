@@ -4,7 +4,7 @@
     <thead>
         <tr>
             <th align="left" colspan="2">
-                <img align="left" src="icons/units/BROT3BT2_icon.png" title="Rhyolite II unit icon" /><img align="right" src="icons/strategicicons/icon_land3_directfire_rest.png" title="icon_land3_directfire" />Rhyolite II<br />Tech 3 Battle Tank
+                <img align="left" src="icons/units/unidentified_icon.png" title="Rhyolite II unit icon" /><img align="right" src="icons/strategicicons/icon_land3_directfire_rest.png" title="icon_land3_directfire" />Rhyolite II<br />Tech 3 Battle Tank
             </th>
         </tr>
     </thead>
