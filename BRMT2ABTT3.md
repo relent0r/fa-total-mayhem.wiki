@@ -4,7 +4,7 @@
     <thead>
         <tr>
             <th align="left" colspan="2">
-                <img align="left" src="icons/units/unidentified_icon.png" title="Caminara MK3 unit icon" /><img align="right" src="icons/strategicicons/icon_land2_directfire_rest.png" title="icon_land2_directfire" />Caminara MK3<br />Tech 2 Advanced Battle Tank
+                <img align="left" src="icons/units/BRMT2ABTT3_icon.png" title="Caminara MK3 unit icon" /><img align="right" src="icons/strategicicons/icon_land2_directfire_rest.png" title="icon_land2_directfire" />Caminara MK3<br />Tech 2 Advanced Battle Tank
             </th>
         </tr>
     </thead>

@@ -4,7 +4,7 @@
     <thead>
         <tr>
             <th align="left" colspan="2">
-                <img align="left" src="icons/units/unidentified_icon.png" title="Snakebite unit icon" /><img align="right" src="icons/strategicicons/icon_experimental_generic_rest.png" title="icon_experimental_generic" />Snakebite<br />Prototype Battle Bot
+                <img align="left" src="icons/units/BRMT3SNAKE_icon.png" title="Snakebite unit icon" /><img align="right" src="icons/strategicicons/icon_experimental_generic_rest.png" title="icon_experimental_generic" />Snakebite<br />Prototype Battle Bot
             </th>
         </tr>
     </thead>

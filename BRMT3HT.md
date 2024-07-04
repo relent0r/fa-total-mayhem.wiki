@@ -4,7 +4,7 @@
     <thead>
         <tr>
             <th align="left" colspan="2">
-                <img align="left" src="icons/units/unidentified_icon.png" title="Carnage unit icon" /><img align="right" src="icons/strategicicons/icon_land3_directfire_rest.png" title="icon_land3_directfire" />Carnage<br />Tech 3 Medium Tank
+                <img align="left" src="icons/units/BRMT3HT_icon.png" title="Carnage unit icon" /><img align="right" src="icons/strategicicons/icon_land3_directfire_rest.png" title="icon_land3_directfire" />Carnage<br />Tech 3 Medium Tank
             </th>
         </tr>
     </thead>

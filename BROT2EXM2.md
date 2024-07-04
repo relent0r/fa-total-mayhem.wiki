@@ -4,7 +4,7 @@
     <thead>
         <tr>
             <th align="left" colspan="2">
-                <img align="left" src="icons/units/unidentified_icon.png" title="Gonarch unit icon" /><img align="right" src="icons/strategicicons/icon_experimental_generic_rest.png" title="icon_experimental_generic" />Gonarch<br />Tech 2 Advanced Battle Tank
+                <img align="left" src="icons/units/BROT2EXM2_icon.png" title="Gonarch unit icon" /><img align="right" src="icons/strategicicons/icon_experimental_generic_rest.png" title="icon_experimental_generic" />Gonarch<br />Tech 2 Advanced Battle Tank
             </th>
         </tr>
     </thead>

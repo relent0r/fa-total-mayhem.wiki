@@ -4,7 +4,7 @@
     <thead>
         <tr>
             <th align="left" colspan="2">
-                <img align="left" src="icons/units/unidentified_icon.png" title="Raider unit icon" /><img align="right" src="icons/strategicicons/icon_land2_directfire_rest.png" title="icon_land2_directfire" />Raider<br />Tech 2 Stealth Tank
+                <img align="left" src="icons/units/BRMT2ST_icon.png" title="Raider unit icon" /><img align="right" src="icons/strategicicons/icon_land2_directfire_rest.png" title="icon_land2_directfire" />Raider<br />Tech 2 Stealth Tank
             </th>
         </tr>
     </thead>

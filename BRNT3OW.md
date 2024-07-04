@@ -4,7 +4,7 @@
     <thead>
         <tr>
             <th align="left" colspan="2">
-                <img align="left" src="icons/units/unidentified_icon.png" title="Owens unit icon" /><img align="right" src="icons/strategicicons/icon_experimental_generic_rest.png" title="icon_experimental_generic" />Owens<br />Tech 3 Advanced Long-Range Missile Mech
+                <img align="left" src="icons/units/BRNT3OW_icon.png" title="Owens unit icon" /><img align="right" src="icons/strategicicons/icon_experimental_generic_rest.png" title="icon_experimental_generic" />Owens<br />Tech 3 Advanced Long-Range Missile Mech
             </th>
         </tr>
     </thead>

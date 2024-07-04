@@ -4,7 +4,7 @@
     <thead>
         <tr>
             <th align="left" colspan="2">
-                <img align="left" src="icons/units/unidentified_icon.png" title="Vesinnee unit icon" /><img align="right" src="icons/strategicicons/icon_experimental_generic_rest.png" title="icon_experimental_generic" />Vesinnee<br />Tech 1 Advanced Bomber
+                <img align="left" src="icons/units/BRPAT1ADVBOMB_icon.png" title="Vesinnee unit icon" /><img align="right" src="icons/strategicicons/icon_experimental_generic_rest.png" title="icon_experimental_generic" />Vesinnee<br />Tech 1 Advanced Bomber
             </th>
         </tr>
     </thead>

@@ -4,7 +4,7 @@
     <thead>
         <tr>
             <th align="left" colspan="2">
-                <img align="left" src="icons/units/unidentified_icon.png" title="Vaikana unit icon" /><img align="right" src="icons/strategicicons/icon_fighter1_antiair_rest.png" title="icon_fighter1_antiair" />Vaikana<br />Tech 1 Fighter
+                <img align="left" src="icons/units/BROAT1FIG_icon.png" title="Vaikana unit icon" /><img align="right" src="icons/strategicicons/icon_fighter1_antiair_rest.png" title="icon_fighter1_antiair" />Vaikana<br />Tech 1 Fighter
             </th>
         </tr>
     </thead>

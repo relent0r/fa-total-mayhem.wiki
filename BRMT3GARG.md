@@ -4,7 +4,7 @@
     <thead>
         <tr>
             <th align="left" colspan="2">
-                <img align="left" src="icons/units/unidentified_icon.png" title="Gargantua unit icon" /><img align="right" src="icons/strategicicons/icon_experimental_generic_rest.png" title="icon_experimental_generic" />Gargantua<br />Tech 3 Advanced Assault Bot
+                <img align="left" src="icons/units/BRMT3GARG_icon.png" title="Gargantua unit icon" /><img align="right" src="icons/strategicicons/icon_experimental_generic_rest.png" title="icon_experimental_generic" />Gargantua<br />Tech 3 Advanced Assault Bot
             </th>
         </tr>
     </thead>

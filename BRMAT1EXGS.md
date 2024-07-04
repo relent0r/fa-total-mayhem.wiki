@@ -4,7 +4,7 @@
     <thead>
         <tr>
             <th align="left" colspan="2">
-                <img align="left" src="icons/units/unidentified_icon.png" title="Eclipse unit icon" /><img align="right" src="icons/strategicicons/icon_experimental_generic_rest.png" title="icon_experimental_generic" />Eclipse<br />Tech 1 Advanced Gunship
+                <img align="left" src="icons/units/BRMAT1EXGS_icon.png" title="Eclipse unit icon" /><img align="right" src="icons/strategicicons/icon_experimental_generic_rest.png" title="icon_experimental_generic" />Eclipse<br />Tech 1 Advanced Gunship
             </th>
         </tr>
     </thead>

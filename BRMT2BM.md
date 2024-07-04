@@ -4,7 +4,7 @@
     <thead>
         <tr>
             <th align="left" colspan="2">
-                <img align="left" src="icons/units/unidentified_icon.png" title="Cybermech unit icon" /><img align="right" src="icons/strategicicons/icon_bot2_directfire_rest.png" title="icon_bot2_directfire" />Cybermech<br />Tech 2 Battle Mech
+                <img align="left" src="icons/units/BRMT2BM_icon.png" title="Cybermech unit icon" /><img align="right" src="icons/strategicicons/icon_bot2_directfire_rest.png" title="icon_bot2_directfire" />Cybermech<br />Tech 2 Battle Mech
             </th>
         </tr>
     </thead>

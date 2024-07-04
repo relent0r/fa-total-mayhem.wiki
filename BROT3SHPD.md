@@ -4,7 +4,7 @@
     <thead>
         <tr>
             <th align="left" colspan="2">
-                <img align="left" src="icons/units/unidentified_icon.png" title="Brute unit icon" /><img align="right" src="icons/strategicicons/icon_structure3_directfire_rest.png" title="icon_structure3_directfire" />Brute<br />Tech 3 Super Heavy Point Defense
+                <img align="left" src="icons/units/BROT3SHPD_icon.png" title="Brute unit icon" /><img align="right" src="icons/strategicicons/icon_structure3_directfire_rest.png" title="icon_structure3_directfire" />Brute<br />Tech 3 Super Heavy Point Defense
             </th>
         </tr>
     </thead>

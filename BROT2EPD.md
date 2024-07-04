@@ -4,7 +4,7 @@
     <thead>
         <tr>
             <th align="left" colspan="2">
-                <img align="left" src="icons/units/unidentified_icon.png" title="Functionality unit icon" /><img align="right" src="icons/strategicicons/icon_experimental_generic_rest.png" title="icon_experimental_generic" />Functionality<br />Tech 2 Experimental Point Defense
+                <img align="left" src="icons/units/BROT2EPD_icon.png" title="Functionality unit icon" /><img align="right" src="icons/strategicicons/icon_experimental_generic_rest.png" title="icon_experimental_generic" />Functionality<br />Tech 2 Experimental Point Defense
             </th>
         </tr>
     </thead>

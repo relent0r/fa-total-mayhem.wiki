@@ -4,7 +4,7 @@
     <thead>
         <tr>
             <th align="left" colspan="2">
-                <img align="left" src="icons/units/unidentified_icon.png" title="Afterburner unit icon" /><img align="right" src="icons/strategicicons/icon_fighter1_antiair_rest.png" title="icon_fighter1_antiair" />Afterburner<br />Tech 1 Advanced Fighter/omber
+                <img align="left" src="icons/units/BRNAT1ADVFIG_icon.png" title="Afterburner unit icon" /><img align="right" src="icons/strategicicons/icon_fighter1_antiair_rest.png" title="icon_fighter1_antiair" />Afterburner<br />Tech 1 Advanced Fighter/omber
             </th>
         </tr>
     </thead>

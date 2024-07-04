@@ -4,7 +4,7 @@
     <thead>
         <tr>
             <th align="left" colspan="2">
-                <img align="left" src="icons/units/unidentified_icon.png" title="Twister MK2 unit icon" /><img align="right" src="icons/strategicicons/icon_land2_directfire_rest.png" title="icon_land2_directfire" />Twister MK2<br />Tech 2 Heavy Armored Tank
+                <img align="left" src="icons/units/BRNT2HT_icon.png" title="Twister MK2 unit icon" /><img align="right" src="icons/strategicicons/icon_land2_directfire_rest.png" title="icon_land2_directfire" />Twister MK2<br />Tech 2 Heavy Armored Tank
             </th>
         </tr>
     </thead>
